@@ -11,8 +11,8 @@
   },
   "dependencies": {
     "@astrojs/preact": "^6.1.6",
-    "astro": "^7.4.13",
-    "preact": "^11.2.0"
+    "astro": "^7.4.14",
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@tailwindcss/typography": "^0.5.20",
